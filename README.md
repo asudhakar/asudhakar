@@ -21,9 +21,8 @@ Tech Lead with **12+ years** building and architecting
 backend systems, microservices, and distributed platforms. I'm a polyglot — fluent in
 **Go**, **TypeScript/JavaScript**, **Python**, and **Java** — and like picking the right
 tool for the problem.
-Currently at **Thukal Innovatives LLP**, I lead 5 - 6 squads of 3-4 AI Engineers delivering AI native applications for clients.
 
-At **Thoughtworks**, I lead squads of 5–8 engineers delivering high-scale fintech platforms
+Currently at **Thukal Innovatives LLP**, I lead 5 - 6 squads of 3-4 AI Engineers delivering AI native applications for clients. Previously at **Thoughtworks**, I lead squads of 5–8 engineers delivering high-scale fintech platforms
 (loan origination, loan management, banking security) on **Kubernetes**, architecting services
 that handle **1M+ requests/day at sub-100ms latency**. I care deeply about clean architecture,
 design patterns, and rigorous peer review — and I apply generative AI across the SDLC, from an
