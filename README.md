@@ -17,10 +17,11 @@
 
 ### About me
 
-Senior software engineer and team lead with **10+ years** building and architecting
+Tech Lead with **12+ years** building and architecting
 backend systems, microservices, and distributed platforms. I'm a polyglot — fluent in
 **Go**, **TypeScript/JavaScript**, **Python**, and **Java** — and like picking the right
 tool for the problem.
+Currently at **Thukal Innovatives LLP**, I lead 5 - 6 squads of 3-4 AI Engineers delivering AI native applications for clients.
 
 At **Thoughtworks**, I lead squads of 5–8 engineers delivering high-scale fintech platforms
 (loan origination, loan management, banking security) on **Kubernetes**, architecting services
