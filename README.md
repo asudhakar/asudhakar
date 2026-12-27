@@ -1,9 +1,4 @@
-<!--
-  GitHub profile README for github.com/asudhakar
-  This file must live in a repo named exactly "asudhakar" to render on your profile.
--->
-
-<h1 align="center">Hi, I'm Sudhakar Annadurai 👋</h1>
+<h1 align="center">Hi, I'm Sudhakar Annadurai AKA (SU-Docker) 👋</h1>
 
 <p align="center">
   <b>AI-Augmented Lead Engineer</b> · Polyglot Backend · Distributed Systems & Cloud · Bangalore, India 🇮🇳
@@ -22,13 +17,13 @@ backend systems, microservices, and distributed platforms. I'm a polyglot — fl
 **Go**, **TypeScript/JavaScript**, **Python**, and **Java** — and like picking the right
 tool for the problem.
 
-Currently at **Thukal Innovatives LLP**, I lead 5 - 6 squads of 3-4 AI Engineers delivering AI native applications for clients. Previously at **Thoughtworks**, I lead squads of 5–8 engineers delivering high-scale fintech platforms
+Currently at **Thukal Innovatives LLP**, I lead 5 - 6 squads of 3-4 AI Engineers building AI native applications for clients. Previously at **Thoughtworks**, I lead squads of 5–8 engineers delivering high-scale fintech platforms
 (loan origination, loan management, banking security) on **Kubernetes**, architecting services
 that handle **1M+ requests/day at sub-100ms latency**. I care deeply about clean architecture,
 design patterns, and rigorous peer review — and I apply generative AI across the SDLC, from an
 LLM-powered code-review system to shipping production systems with self-hosted AI coding agents.
 
-- 🔭 Currently building **[Vasool.App](https://vasool.app)** — a multi-tenant loan management SaaS for microfinance
+- 🔭 Currently building **[Thukal Innovatives LLP](https://thukal.io)** — AI agents that take real work off a business's hands, and the apps people use them in.
 - 🤖 Working at the intersection of distributed systems and **generative AI** in the SDLC
 - 🌱 Always learning across languages and stacks
 - ✍️ I write at [sudhakarannadurai.wordpress.com](https://sudhakarannadurai.wordpress.com/)
